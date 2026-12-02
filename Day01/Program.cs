@@ -10,6 +10,8 @@ class Program
         var orderedNumbers = from count in counts orderby count.Value descending select count.Key;
         var orderedNumsList = orderedNumbers.ToList();
 
+        // Part 1
+        
         int result = 1;
         for(int i = 0; i <3; ++i)
         {
