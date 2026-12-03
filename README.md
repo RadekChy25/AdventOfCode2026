@@ -1,6 +1,6 @@
 # 🎄 Advent of Code
 
-My solutions to [Advent of Code](https://adventofcode.com/), the annual Advent calendar of programming puzzles created by [Eric Wastl](https://twitter.com/ericwastl). They may not be the most efficient, but that is not the point for now. The purpose is to get accustomed to programming in C# and improve my problem solving skills. 
+My solutions to [Advent of Code](https://adventofcode.com/), the annual Advent calendar of programming puzzles created by [Eric Wastl](https://twitter.com/ericwastl).
 
 ## About
 
